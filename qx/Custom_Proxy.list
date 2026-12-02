@@ -1,3 +1,6 @@
+HOST,tailscale.com,Custom_Proxy
+HOST,www.tailscale.com,Custom_Proxy
+HOST,ts.net,Custom_Proxy
 HOST-SUFFIX,ip.sb,Custom_Proxy
 HOST-SUFFIX,ipify.org,Custom_Proxy
 HOST-SUFFIX,services.googleapis.cn,Custom_Proxy
